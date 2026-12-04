@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Guest check-in | Favour &amp; Benedict</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600&family=Montserrat:wght@400;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="styles.css">
+<style>
+ body{background:var(--green-dd);color:#F6F0DC;min-height:100vh}
+ .ck{width:min(100% - 32px,520px);margin:0 auto;padding:28px 0 60px}
+ .ck h1{font-family:var(--f-head);font-size:26px;letter-spacing:.1em;text-transform:uppercase;text-align:center;color:var(--gold-l);margin:0 0 4px}
+ .ck .sub{text-align:center;margin:0 0 22px;font-style:italic}
+ .ck .box{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,55,.5);border-radius:14px;padding:18px;margin-bottom:16px}
+ .ck label{display:block;font-family:var(--f-label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--gold-l)}
+ .ck input{width:100%;min-height:52px;padding:10px 14px;border-radius:10px;border:1.5px solid #B9B08F;font:inherit;font-size:20px;background:#fff;color:#1B3A2C;margin-bottom:12px}
+ .ck .btn{width:100%;margin-bottom:10px}
+ #res{border-radius:14px;padding:22px 18px;text-align:center;display:none;margin-top:6px}
+ #res.ok{display:block;background:#0E6B3B;border:2px solid #7CE0A5}
+ #res.warn{display:block;background:#7A5A0B;border:2px solid #F3D77A}
+ #res.bad{display:block;background:#7A1F3D;border:2px solid #F3A5BB}
+ #res h2{font-family:var(--f-head);font-size:24px;margin:0 0 6px;letter-spacing:.06em}
+ #res .n{font-size:30px;font-weight:600;margin:6px 0 0;line-height:1.2}
+ #res p{margin:4px 0;font-size:20px}
+ video{width:100%;border-radius:12px;display:none;margin-bottom:10px;background:#000}
+ .fine{font-size:17px;color:#D9D3BC}
+</style>
+</head>
+<body data-page="checkin">
+<main class="ck">
+  <h1>Guest check-in</h1>
+  <p class="sub">For the wedding coordinators only</p>
+  <div class="box">
+    <label for="key">Staff key</label>
+    <input id="key" type="password" autocomplete="off" placeholder="Enter the staff key once">
+    <label for="code">Guest code</label>
+    <input id="code" type="text" autocapitalize="characters" autocomplete="off" placeholder="FB-XXXX-XXXX">
+    <button id="verify" class="btn btn-gold" type="button">Verify guest</button>
+    <video id="vid" playsinline muted></video>
+    <button id="scan" class="btn btn-line" type="button">Scan QR with camera</button>
+    <p class="fine" id="scanNote">Or use the phone's normal camera: scanning a guest's QR opens this page with the code already filled in.</p>
+  </div>
+  <div id="res" role="status" aria-live="polite"></div>
+</main>
+<script src="script.js" defer></script>
+<script src="checkin.js" defer></script>
+</body>
+</html>
