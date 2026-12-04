@@ -41,7 +41,7 @@ const CONFIG = {
     { name: 'Green', css: '--green' },
     { name: 'Gold', css: '--gold', metal: true },
   ],
-  father: { label: 'Father of the Day', name: 'Hon. Lazarus Nwoba Nwonuku', role: 'Ebonyi State Coordinator, PBAT Door-to-Door Campaign' },
+  father: { label: 'Wedding Sponsor', name: 'Hon. Lazarus Nwoba Nwonuku', role: 'Ebonyi State Coordinator, PBAT Door-to-Door Campaign' },
   story: {
     intro: "Our story didn't start with anything magical. It started with a simple hello inside a tricycle, one Monday morning on her way to school.",
     moments: [
